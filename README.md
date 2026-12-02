@@ -26,7 +26,7 @@ Alongside my professional work, I build mobile apps, websites for businesses and
 
 As the technical collaborator for **Leaf Properties**, I develop and maintain its property website, internal CRM, and supporting business tools.
 
-## Leaf Properties — Website & Business Tools
+## Leaf Properties - Website & Business Tools
 
 **A suite of web applications supporting a real estate team's daily work.**
 
